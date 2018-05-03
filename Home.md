@@ -59,11 +59,11 @@ We recommend using [Bundler](http://bundler.io/) to install and run Jekyll. Bund
 1. Create an account on [Github](https://github.com/join?source=header-home) and/or Sign in.
 2. Go to the [main repository](https://github.com/maggima/maggima.github.io/tree/example#fork-destination-box) and Fork a copy to your personal account.
 
-<img src="images\fork.png" height="100px" />
+<img src="images/fork.png" height="100px" />
 
 4. Copy the address of your forked repository (Following button on Github)
 
-![Clone](images\clone.png)
+![Clone](images/clone.png)
 
 5. Open Git Bash and clone the repository to the desired location
 
@@ -117,7 +117,7 @@ The menu is described in _data/navigation.yml. Here is an example of it's struct
       href: "subfolder2/"
 ```
 
-![Top navigation](images\topnavbar.png)
+![Top navigation](images/topnavbar.png)
 
 ### Content pages
 
@@ -151,7 +151,7 @@ order: 1
 
 ### Side navigation menu
 
-![1524655602674](images\leftnavbar.png)
+![1524655602674](images/leftnavbar.png)
 
 
 
